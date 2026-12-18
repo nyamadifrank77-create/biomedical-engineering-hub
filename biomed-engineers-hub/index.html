@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A welcoming starting point for students and aspiring biomedical engineers.">
+  <title>BioEng Hub | Explore Biomedical Engineering</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="BioEng Hub home">
+      <span class="brand-mark">B<span>+</span></span>
+      <span>BioEng <strong>Hub</strong></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="resources.html">Explore</a>
+      <a class="nav-cta" href="#join">Join the community</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">ENGINEERING A HEALTHIER FUTURE</p>
+        <h1>Where future <span>biomedical engineers</span> begin.</h1>
+        <p class="hero-intro">Discover how engineering, biology and medicine come together to solve real healthcare challenges. Learn the basics, explore career paths and find your next step.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="resources.html">Start exploring <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#what-is-bme">What is biomedical engineering?</a>
+        </div>
+        <div class="hero-proof">
+          <span class="proof-icon" aria-hidden="true">✦</span>
+          <p><strong>Curiosity is your starting point.</strong><br>Build knowledge one discovery at a time.</p>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="art-glow"></div>
+        <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1100&q=85" alt="Biomedical laboratory equipment used for scientific research">
+        <div class="floating-note note-top"><span class="note-symbol">⌬</span><span><strong>Biology</strong><small>Understand life</small></span></div>
+        <div class="floating-note note-bottom"><span class="note-symbol">⚙</span><span><strong>Engineering</strong><small>Design solutions</small></span></div>
+        <div class="image-caption">SCIENCE MEETS HUMANITY</div>
+      </div>
+    </section>
+
+    <section class="intro-section section-wrap" id="what-is-bme">
+      <div class="section-heading">
+        <p class="eyebrow">THE FIELD, IN A NUTSHELL</p>
+        <h2>What is biomedical engineering?</h2>
+      </div>
+      <div class="intro-grid">
+        <p class="large-copy">Biomedical engineering applies engineering principles and design to biology and medicine.</p>
+        <div class="intro-detail">
+          <p>Biomedical engineers help create and improve technologies that support healthcare. Their work can range from medical devices and artificial limbs to imaging systems, rehabilitation technology and tools for medical research.</p>
+          <a class="arrow-link" href="resources.html">Discover areas of the field <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="pathways-section">
+      <div class="section-wrap">
+        <div class="section-heading heading-row">
+          <div>
+            <p class="eyebrow">EXPLORE THE POSSIBILITIES</p>
+            <h2>Many disciplines. One purpose.</h2>
+          </div>
+          <a class="text-link" href="resources.html">Explore all areas <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="pathway-grid">
+          <article class="pathway-card">
+            <div class="card-icon">⌁</div>
+            <p class="card-number">01 / DEVICES</p>
+            <h3>Medical devices</h3>
+            <p>Develop technologies such as patient monitors, prosthetics and diagnostic equipment.</p>
+          </article>
+          <article class="pathway-card">
+            <div class="card-icon">◎</div>
+            <p class="card-number">02 / IMAGING</p>
+            <h3>Medical imaging</h3>
+            <p>Help improve the tools clinicians use to see inside the human body.</p>
+          </article>
+          <article class="pathway-card">
+            <div class="card-icon">⌬</div>
+            <p class="card-number">03 / BIOLOGY</p>
+            <h3>Tissue engineering</h3>
+            <p>Explore cells, biomaterials and ways to repair or replace damaged tissues.</p>
+          </article>
+          <article class="pathway-card">
+            <div class="card-icon">⌘</div>
+            <p class="card-number">04 / COMPUTING</p>
+            <h3>Health technology</h3>
+            <p>Use data, software and intelligent systems to support better healthcare.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="join-section section-wrap" id="join">
+      <div class="join-copy">
+        <p class="eyebrow">YOUR JOURNEY STARTS HERE</p>
+        <h2>Stay curious.<br><span>Keep building.</span></h2>
+        <p>Get occasional learning ideas, beginner-friendly resources and inspiration for your biomedical engineering journey.</p>
+      </div>
+      <form class="join-form" id="join-form" novalidate>
+        <div class="form-heading">
+          <span class="form-icon">✳</span>
+          <div><h3>Join the community</h3><p>Connect with the world of biomedical engineering.</p></div>
+        </div>
+        <label for="full-name">Your name</label>
+        <input id="full-name" name="name" type="text" placeholder="e.g. Ama Mensah" autocomplete="name" required>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <label for="interest">What interests you most?</label>
+        <select id="interest" name="interest" required>
+          <option value="">Choose an area</option>
+          <option>Medical devices</option>
+          <option>Medical imaging</option>
+          <option>Tissue engineering</option>
+          <option>Health technology</option>
+          <option>Still exploring</option>
+        </select>
+        <button class="button button-primary form-submit" type="submit">Join the community <span aria-hidden="true">→</span></button>
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">B<span>+</span></span><span>BioEng <strong>Hub</strong></span></a>
+    <p>For the curious minds shaping the future of healthcare.</p>
+    <div class="footer-bottom"><span>© 2026 BioEng Hub</span><span>Learn · Imagine · Innovate</span></div>
+  </footer>
+</body>
+</html>
