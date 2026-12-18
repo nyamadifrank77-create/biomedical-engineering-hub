@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore biomedical engineering topics, skills and beginner learning resources.">
+  <title>Explore | BioEng Hub</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="BioEng Hub home">
+      <span class="brand-mark">B<span>+</span></span>
+      <span>BioEng <strong>Hub</strong></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="resources.html">Explore</a>
+      <a class="nav-cta" href="index.html#join">Join the community</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="section-wrap page-hero-inner">
+        <p class="eyebrow">LEARN AT YOUR OWN PACE</p>
+        <h1>Explore the world<br>of <span>biomedical engineering.</span></h1>
+        <p>There is more than one way to make a difference in healthcare. Start with a topic that sparks your curiosity.</p>
+        <a class="button button-primary" href="#learning-paths">Find your starting point <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="page-hero-decoration" aria-hidden="true">B+</div>
+    </section>
+
+    <section class="section-wrap explore-section" id="learning-paths">
+      <div class="section-heading heading-row">
+        <div>
+          <p class="eyebrow">A FIELD OF POSSIBILITIES</p>
+          <h2>Find an area to explore.</h2>
+        </div>
+        <p class="section-side-note">Choose a topic to see a short introduction.</p>
+      </div>
+      <div class="filter-bar" aria-label="Filter learning topics">
+        <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All topics</button>
+        <button class="filter-button" type="button" data-filter="technology" aria-pressed="false">Technology</button>
+        <button class="filter-button" type="button" data-filter="biology" aria-pressed="false">Biology</button>
+        <button class="filter-button" type="button" data-filter="design" aria-pressed="false">Design</button>
+      </div>
+      <div class="explore-grid">
+        <article class="explore-card" data-category="technology">
+          <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=900&q=85" alt="Medical imaging scan displayed for clinical analysis">
+          <div class="explore-card-body"><p class="card-number">01 / TECHNOLOGY</p><h3>Medical imaging</h3><p>Learn how technologies such as MRI, ultrasound and X-ray help clinicians examine the human body.</p><span class="topic-tag">Physics · Computing · Healthcare</span></div>
+        </article>
+        <article class="explore-card" data-category="biology">
+          <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=85" alt="Laboratory equipment used in biomedical research">
+          <div class="explore-card-body"><p class="card-number">02 / BIOLOGY</p><h3>Tissue engineering</h3><p>Discover how cells, biomaterials and engineering approaches are studied to support tissue repair.</p><span class="topic-tag">Cells · Materials · Biology</span></div>
+        </article>
+        <article class="explore-card" data-category="design">
+          <img src="https://images.unsplash.com/photo-1581093458791-9d42e3c6f5a5?auto=format&fit=crop&w=900&q=85" alt="Engineer working with technical equipment in a laboratory">
+          <div class="explore-card-body"><p class="card-number">03 / DESIGN</p><h3>Medical devices</h3><p>Explore how engineers design, test and improve devices that support patient care.</p><span class="topic-tag">Design · Electronics · Safety</span></div>
+        </article>
+        <article class="explore-card" data-category="technology">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=85" alt="Digital data visualisation on a computer screen">
+          <div class="explore-card-body"><p class="card-number">04 / TECHNOLOGY</p><h3>Biomedical data</h3><p>See how data analysis and computing can help researchers understand health information.</p><span class="topic-tag">Programming · Statistics · Data</span></div>
+        </article>
+        <article class="explore-card" data-category="design">
+          <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=900&q=85" alt="Scientific model used to study human anatomy">
+          <div class="explore-card-body"><p class="card-number">05 / DESIGN</p><h3>Biomechanics</h3><p>Understand how forces and movement affect the human body, from joints to prosthetic design.</p><span class="topic-tag">Mechanics · Anatomy · Movement</span></div>
+        </article>
+        <article class="explore-card" data-category="biology">
+          <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=900&q=85" alt="Scientist conducting research in a biomedical laboratory">
+          <div class="explore-card-body"><p class="card-number">06 / BIOLOGY</p><h3>Biomaterials</h3><p>Explore materials designed to interact with biological systems, including implants and wound-care materials.</p><span class="topic-tag">Materials · Chemistry · Biology</span></div>
+        </article>
+      </div>
+      <p class="empty-message" id="empty-message" hidden>No topics match this filter.</p>
+    </section>
+
+    <section class="skills-section">
+      <div class="section-wrap skills-grid">
+        <div>
+          <p class="eyebrow">BUILD YOUR FOUNDATION</p>
+          <h2>Skills worth developing.</h2>
+          <p class="skills-intro">You do not need to know everything before you begin. A strong foundation grows through practice, questions and curiosity.</p>
+        </div>
+        <div class="skills-list">
+          <div><span>01</span><p><strong>Mathematics and physics</strong><small>Understand the principles behind engineering systems.</small></p></div>
+          <div><span>02</span><p><strong>Biology and human anatomy</strong><small>Learn how the body works and responds to technology.</small></p></div>
+          <div><span>03</span><p><strong>Programming and data</strong><small>Build confidence with computational problem-solving.</small></p></div>
+          <div><span>04</span><p><strong>Communication and teamwork</strong><small>Explain ideas clearly and work across disciplines.</small></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="next-step section-wrap">
+      <div><p class="eyebrow">TAKE THE NEXT STEP</p><h2>Your curiosity can become a contribution.</h2><p>Keep learning, follow questions that interest you and look for opportunities to apply what you discover.</p></div>
+      <a class="button button-light" href="index.html#join">Join the community <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">B<span>+</span></span><span>BioEng <strong>Hub</strong></span></a>
+    <p>For the curious minds shaping the future of healthcare.</p>
+    <div class="footer-bottom"><span>© 2026 BioEng Hub</span><span>Learn · Imagine · Innovate</span></div>
+  </footer>
+</body>
+</html>
